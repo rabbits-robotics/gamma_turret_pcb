@@ -34,7 +34,7 @@
 - [ ] **Step 1: 旧設計の退避**
 
 ```powershell
-cd C:\Users\kota0\Desktop\Rabbits\board_ws\gamma_turret
+cd <board_ws の絶対パス>\gamma_turret
 New-Item -ItemType Directory -Force old_design
 Copy-Item gamma_turret.kicad_sch,gamma_turret.kicad_pcb,gamma_turret.net old_design\
 ```
