@@ -22,6 +22,8 @@
 回路図は [gamma_turret.pdf](./gamma_turret.pdf)、部品表は [bom.csv](./bom.csv)、3D は [gamma_turret.step](./gamma_turret.step)。
 設計時の検討は [docs/](./docs/) に、旧 STM32 版の設計は [old_design/](./old_design/) に残している。
 
+BNO055 は秋月電子のモジュール（AE-BNO055-BO）を UART モードで載せる。モジュールのジャンパは、J3 と J4 を接続、J5 を除去、J2 を開放にする。J3 と J5 が同時に閉じていると、モジュールの電源出力が GND に短絡してレギュレータが発熱し、モジュールが壊れる。はんだを盛る前に、無電源で導通を確認する。
+
 ## v1.0 の注意
 
 - 未配線 1 箇所をジャンパで対応している（D1 のアノード側。[docs/2026-10-18-v1.0-power-on.md](./docs/2026-10-18-v1.0-power-on.md)）
